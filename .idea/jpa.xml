@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="PersistenceUnitSettings">
+    <persistence-units>
+      <persistence-unit moduleName="restmanager" name="restmanager" framework="Spring Data JDBC" ormUnit="restmanager" defaultDataSourceId="b2eef01b-0af2-4312-b0ca-6938a1082828" />
+    </persistence-units>
+  </component>
+</project>
